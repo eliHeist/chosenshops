@@ -1,0 +1,17 @@
+[project]
+name = "chosenshops"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "django-allauth>=65.13.1",
+    "django-cleanup>=9.0.0",
+    "django-cotton>=2.5.0",
+    "django-htmx>=1.26.0",
+    "django-storages[azure]>=1.14.6",
+    "django-widget-tweaks>=1.5.0",
+    "djangosetupheist>=0.6.2",
+    "pillow>=12.0.0",
+    "resend>=2.19.0",
+]
