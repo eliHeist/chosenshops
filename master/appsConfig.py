@@ -1,6 +1,14 @@
 from django.urls import path, include
 
 app_configs = [
+	{ 'app_name': 'backend.deliveries', 'url': 'backend/deliveries/', 'namespace': 'deliveries' },
+
+	{ 'app_name': 'backend.logs', 'url': 'backend/logs/', 'namespace': 'logs' },
+
+	{ 'app_name': 'backend.orders', 'url': 'backend/orders/', 'namespace': 'orders' },
+
+	{ 'app_name': 'backend.products', 'url': 'backend/products/', 'namespace': 'products' },
+
 	{ 'app_name': 'app.private', 'url': 'app/private/', 'namespace': 'private' },
 
 	{ 'app_name': 'app.public', 'url': 'app/public/', 'namespace': 'public' },
